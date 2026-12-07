@@ -1,6 +1,8 @@
+> [Open the current English guide for v2](README.md). This page preserves the earlier evaluation notes.
+
 # show-receipts
 
-[中文](README.md) · **English**
+[中文](README.zh.md) · **English**
 
 > Before a document goes out, have the AI check every claim in it against the materials you actually have.
 

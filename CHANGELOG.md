@@ -1,3 +1,10 @@
+# Release notes
+
+## 2.0.0
+
+- Add a standalone English audit UI, a Node CLI and exact path matching with inventory line references.
+- Separate manual review findings from missing paths. Preserve the legacy Python checker and frozen evaluations.
+
 # 更新记录
 
 ## 0.2.1（2026-10-26）

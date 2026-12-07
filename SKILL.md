@@ -12,10 +12,14 @@ description: >
   中文触发：发之前帮我查一下、有没有瞎写的、这些数字站得住吗、诚实度检查、核一下 README、拿出证据。
 metadata:
   author: 赵永明
-  version: 0.2.1
+  version: 2.0.0
 ---
 
-# show-receipts · 拿出证据
+# Show Receipts v2
+
+For an exact repository inventory check, run `node <skill-dir>/scripts/audit.js <doc> --root <repo> --json` with Node.js 20 or later. Cite the document line and inventory path. Verify the contents separately. Treat review flags as prompts for investigation. When Node is unavailable, use the legacy Python procedure below and identify the checker used. Its basename matching is more permissive.
+
+## show-receipts · 拿出证据
 
 文档发出去之前，先对一遍账：每个数字、每个「已上线」、每个文件名，都要在作者手里的材料里找得到出处。
 
