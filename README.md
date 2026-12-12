@@ -2,7 +2,15 @@
 
 Check the claims in a README before shipping it. Match paths to a repository inventory, flag statements that need evidence, and give a reviewer the exact lines to inspect.
 
-**[Live demo](https://panglezym.github.io/show-receipts/)** · [Download offline](https://github.com/panglezym/show-receipts/releases/download/v2.0.0/show-receipts.html) · [Review skill](SKILL.md) · [Earlier Chinese guide](README.zh.md)
+**[Live demo](https://panglezym.github.io/show-receipts/)** · [Download offline](https://github.com/panglezym/show-receipts/releases/download/v2.0.1/show-receipts.html) · [Review skill](SKILL.md) · [Earlier Chinese guide](README.zh.md)
+
+Install the [review skill](SKILL.md) for your agent, or [try a blind comparison](https://panglezym.github.io/skill-arena/blind.html) from the original experiment.
+
+```sh
+npx skills add panglezym/show-receipts
+```
+
+Try asking, “Which promises in this README can you verify against this checkout? Show me the evidence for each one.”
 
 ![A draft README with a missing file, a claim to review and two backed paths](docs/preview.png)
 
@@ -42,3 +50,7 @@ Give the [review skill](SKILL.md) the document, original sources and inventory. 
 Run `node --test tests/*.test.js` to check path handling and exit codes. Rebuild the offline page with `python3 -B tools/build.py` using Python 3.9+. Edit the sources in [web](web/).
 
 [MIT license](LICENSE)
+
+## More from the same author
+
+[Try the skill blind test](https://panglezym.github.io/skill-arena/blind.html) · [Follow @panglezym on GitHub](https://github.com/panglezym)

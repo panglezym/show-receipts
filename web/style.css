@@ -1,1 +1,33 @@
 #findings{max-height:540px;overflow:auto}.finding{padding:14px 0;border-top:1px solid var(--line)}.finding strong{font:600 14px/1.5 var(--mono);display:block;margin:7px 0}.finding p{color:var(--ink2);font-size:14px}.finding small{display:block;margin-top:8px;color:var(--g)}#filters button{font-size:12px;padding:6px 9px}#doc,#tree{background:var(--tint)}.split{gap:34px}#tree{font-size:13px}@media(max-width:690px){.split{gap:20px}#doc,#tree{max-height:155px}.toolbar button{font-size:11px}}
+
+header { height:auto; min-height:72px; flex-wrap:wrap; padding-block:10px; }
+header nav { margin-left:auto }
+.visit,.visit-more { display:flex; gap:14px; align-items:center; flex-wrap:wrap; font:600 13px/1.4 var(--mono) }
+.visit { margin-left:8px; padding-left:18px; border-left:1px solid var(--edge) }
+.visit a,.visit-more a { color:var(--g); text-decoration:none; padding-block:9px }
+.visit a:hover,.visit-more a:hover { text-decoration:underline; text-underline-offset:4px }
+.visit .author { color:var(--ink) }
+.visit-more { border-top:1px dashed var(--edge); padding:10px 0; margin:0 40px; justify-content:space-between; gap:0 18px }
+@media(max-width:850px){
+  .visit-more { margin-inline:20px }
+  header { gap:4px 8px }
+  .visit { margin:0 0 0 auto; padding:0; border:0; gap:12px }
+  .visit a { font-size:12px }
+  .brand { font-size:16px }
+}
+@media(max-width:760px){
+  header { min-height:58px; padding-block:4px 10px }
+  header nav { width:100%; order:3; margin:0; justify-content:flex-end }
+  header nav button:first-child { margin-right:auto }
+  .visit-more { font-size:12px; margin-inline:14px }
+}
+@media(max-width:400px){
+  header .brand { font-size:14px }
+  .visit { gap:8px }
+  .visit a { font-size:11px }
+}
+
+#install-skill { margin:0 40px; padding:15px 0; border-top:1px solid var(--line) }
+#install-skill pre { user-select:all }
+@media(max-width:850px){ #install-skill { margin-inline:20px } }
+@media(max-width:690px){ #install-skill { margin-inline:13px } }
